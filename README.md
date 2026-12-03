@@ -1,2 +1,13 @@
-# myportfolio
-A responsive personal portfolio showcasing my web projects, skills and journey as a second-year AI &amp; Data Science student. It features Theni Explorer, a smart travel guide, and Theni Farm Connect, a platform connecting farmers and buyers. It has a modern dark design with a clean layout that works on phones and desktops.
+Rithika Sri Athirajasekar - Portfolio
+
+Files:
+  index.html  - page content
+  style.css   - all styling
+
+How to use:
+  Open index.html in any browser (needs internet once for Google Fonts).
+
+How to publish for free:
+  1. Go to https://app.netlify.com/drop
+  2. Drag the whole 'portfolio' folder onto the page.
+  3. Netlify gives you a live link.
